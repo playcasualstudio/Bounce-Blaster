@@ -1,0 +1,2538 @@
+fileFormatVersion: 2
+guid: bfb1bc4b80874d14b8d97e6c71046211
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_0
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1866
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2597d464a091aef4faab6c6c8b0fc3ce
+      internalID: 529807355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_1
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 1866
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd1ee321723845f44a65dc19135f9738
+      internalID: 1160349681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_2
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1626
+        width: 222
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84b1e173a4fa7c3478270596aaf45fc1
+      internalID: -439639309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_3
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 1828
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9c4aacb6c8481f4fa08ec4fdf50c3be
+      internalID: 71299412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_4
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 1615
+        width: 178
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c79650d69e212f441a5e8e85dc18cf99
+      internalID: -14936179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_5
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 1628
+        width: 274
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7d89105702305a49bbb795a6f7c6561
+      internalID: 1533953074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_6
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 1788
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1af555d542a777a46beed3525e07826b
+      internalID: -1455420798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_7
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1785
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fb13ef15a2470843951633187930609
+      internalID: -7304941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_8
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 1697
+        width: 219
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a5f765c6b2d436468d8b8e2c38b7f38
+      internalID: -1517289232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_9
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 1770
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a18ca8fecb2e124ab662a5fc435f0c5
+      internalID: 1030371401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_10
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 1758
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbbf2cb8a243fab43a241cbe14138a03
+      internalID: 1518084453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_11
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 1710
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89e0102df5896b5488ff23295efb9671
+      internalID: -1272969614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_12
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 1692
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a77f76637942e3c4c917f38e1cc51d22
+      internalID: -1331781864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_13
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1692
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9379f19980a0f84198f52b640b48a44
+      internalID: -1026264782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_14
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1665
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca0e740d4034ba2499ee3efa09324df9
+      internalID: -1266223907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_15
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 1648
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79cb226dce009a2428870d58dc7ebb8b
+      internalID: -1546514680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_16
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1614
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10a58314b8a80404ebcf3f4e184dc543
+      internalID: -16241999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_17
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1401
+        width: 122
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fa067cc9f041924bb89bdbd63879b56
+      internalID: 1314529260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_18
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1464
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f710fda9553ba74d9120bdd693b3abe
+      internalID: 38067000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_19
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1228
+        width: 249
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 176708e475680df40853ac8c0951b17d
+      internalID: -120022550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_20
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1398
+        width: 140
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 074a59d8ddbbce54cb6881b8106c0251
+      internalID: 700798896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_21
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1311
+        width: 249
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed292e9ded5a381428cfbb4269c29ff9
+      internalID: 373147492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_22
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 1439
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 602e6f5427fb7954082fd74f58501972
+      internalID: -2002829927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_23
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 1434
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d92eece81fd95f2469951dc3788a04a8
+      internalID: 364989153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_24
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 1422
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88d5f3328a91d7941b736d8d1fde2ffa
+      internalID: -933541300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_25
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1412
+        width: 50
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65cf93ec84494e34c9c1968308a4d880
+      internalID: -623528422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_26
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 1266
+        width: 138
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e435bedb614ee440b910582216aed07
+      internalID: 1572413262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_27
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 1383
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30f373a08d5af0c43ba7ed5e0baa79d7
+      internalID: 2020969968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_28
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 1348
+        width: 181
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d83794fe5fc4be6468cb35254a4fdfdc
+      internalID: -105376634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_29
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1392
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd960ba467881414a8527190594b87fc
+      internalID: -767712954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_30
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 1364
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02fcc6d70dd79734dacfade77bc47975
+      internalID: 1542913614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_31
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 1317
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e899b5d3aaadd64b97ec426999ac485
+      internalID: 473648538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_32
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1356
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be25c36b1e156eb40a19ac7cf1b9a35f
+      internalID: 782503297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_33
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 1294
+        width: 107
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 820007546b301924894f4bc718e73310
+      internalID: 260034983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_34
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1344
+        width: 53
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7599b19e65c286e4590d5733837131af
+      internalID: -1181426140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_35
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1328
+        width: 36
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2fcfcd9f2a76bf43a61ce09af36eca1
+      internalID: 298697140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_36
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1278
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdc1be46bdb2f484299257f25c993940
+      internalID: 416203115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_37
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 1278
+        width: 34
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79003bfcc8e12c3498a707045dd70967
+      internalID: -2019008225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_38
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 1296
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b71e12602bd63454ba42f2f9ae724bc0
+      internalID: 470888560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_39
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 1268
+        width: 38
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63771122f80a1504e923cd41703841c2
+      internalID: -1137818752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_40
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1268
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cd23956de07971499a4ae276d1fa68d
+      internalID: -1716223876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_41
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 1260
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 590c6ef92a1fd7144aba340a3fd36ebf
+      internalID: -1044022556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_42
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 1260
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34e0b0ce00dbc2648831c14f97ab5aa9
+      internalID: 395812078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_43
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1212
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 839cbe350605c52429b2c902bde7d066
+      internalID: 315398809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_44
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 904
+        width: 271
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66b2dec02f7dbcf4a82bfa33dd0e28ef
+      internalID: -1988169037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_45
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1116
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c97aa0e6e9aa1594d8f58996f7a21595
+      internalID: 519762276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_46
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 1086
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cc070c38fe3fba4d9be98210be409a8
+      internalID: -1179539500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_47
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1020
+        width: 130
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ba839e956dd003479c8821d04f19e94
+      internalID: -1055772760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_48
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 1056
+        width: 30
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e212ccadbac19904697f2e8254ab2d50
+      internalID: 1629816390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_49
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 915
+        width: 255
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f6d39b2989591648a69f8b9fe6ad2ce
+      internalID: 98214942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_50
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 1058
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d9293daa2559bb418f5a0fa58bbe994
+      internalID: 1122902610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_51
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1055
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a07aee2f24855134da77163291db3acb
+      internalID: 531808272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_52
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1059
+        width: 33
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44c17c4c8309b7d4db2c83b8494cf30f
+      internalID: 2107408121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_53
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1050
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa870cb9dce0d8a47852f40d745da8eb
+      internalID: 1319759635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_54
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 989
+        width: 227
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c538b6fbdb0589948a0a5bc8c5f30db2
+      internalID: -1398151763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_55
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 963
+        width: 47
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ea2381894b52df49974d9f0cb99c4ae
+      internalID: -310903391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_56
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 971
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc300766831c4e9419b2f65ad38de4db
+      internalID: -1030493060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_57
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 928
+        width: 260
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f02fd040338f6f6488913269dcedf36e
+      internalID: 327883541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_58
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 972
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75bd8659f3802d6498aa99483564f88d
+      internalID: -839307206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_59
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 960
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 649ff25e082b01844a878ebc9f92ca62
+      internalID: -485046765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_60
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 924
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73fe5913b1eaed24bb85ed97d01b4f91
+      internalID: -966913502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_61
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 918
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c2b8a9662cf86746bd1a1fd33cdb994
+      internalID: -1152832678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_62
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 912
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0bc502dc8873e247ac8ef9f5d5142fe
+      internalID: 1138240772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_63
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 912
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b800f2867bc0c9499677909b76690e9
+      internalID: -1162334064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_64
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 750
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 253092a8ba89aa94091fbf40eaa197b1
+      internalID: 1745525975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_65
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 750
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66fcb5fbdd6bfc74da682937a4754ac8
+      internalID: 1945553272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_66
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 750
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c69afdd41c17df34c83363b0086e7ccb
+      internalID: -16292207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_67
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 710
+        width: 84
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bce2803954407b4799994afb70d96d4
+      internalID: 2006612365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_68
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 556
+        width: 159
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d663956053f56d745b83fb510bc57fe6
+      internalID: 2097224533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_69
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 750
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d5d0da21b3f6214cb99dfc7a74a47b6
+      internalID: -937193552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_70
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 561
+        width: 226
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1be908f99fa882948b60e86d1a897734
+      internalID: 1286740541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_71
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 562
+        width: 278
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cd1ae45671ade14fa5bbcd0ac483dfe
+      internalID: 910796989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_72
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 558
+        width: 272
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f23897514d17f02468f687249009eeed
+      internalID: -1812729376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_73
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 675
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8899dad83da505b46a0fffe1270b56bd
+      internalID: -1570814729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_74
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 687
+        width: 48
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fcb62f9aa8252248b54e07c31cd407e
+      internalID: -490917250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_75
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 672
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b259d2b0c06df194a943c2ec22d2cd07
+      internalID: 1212721179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_76
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 654
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce6dfee5e46cdf642b5b2f39c2230cde
+      internalID: 827045748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_77
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 548
+        width: 44
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33e5284d552c7ae4d896aef792943207
+      internalID: -5054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_78
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 588
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e92eb8c8c75528419de6c16cb981aeb
+      internalID: 969552737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_79
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 599
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67ee989d97c605f42ae42c5dff7ca20b
+      internalID: -1868074278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_80
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 588
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f926dfc0925aed5408f48b439ad5985d
+      internalID: 561135843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_81
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 588
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb8f0f9bf85e76a439cb1f00da4e4076
+      internalID: 993290211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_82
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 558
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21c1452018b6fd44d83ce726e832b5ff
+      internalID: -2057063820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_83
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 540
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 883ab3af9ab9003459d8ce76f0a87458
+      internalID: 1896338807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_84
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 540
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20aae61404008ec45bcc16ce3a5bdd09
+      internalID: -954865192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_85
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 540
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d733dd7fd8be3e04d9fa382bfed2a021
+      internalID: -253484182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_86
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 540
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2129bc46cf6a6244da002f73a7dff155
+      internalID: 260380653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_87
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 215
+        width: 246
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79abd0f480fd78148a109bd32443e9ed
+      internalID: 606546657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_88
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 320
+        width: 98
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb8637ca8e41ff642b7a5ab7a8e0f431
+      internalID: -63858460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_89
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 324
+        width: 97
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 734a1e6049b2fb941bea7fa90adbf744
+      internalID: 2043309402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_90
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 186
+        width: 258
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36ebcc4896cd2eb4eb8bad9962b7451e
+      internalID: -1854226514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_91
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 366
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 327599159d03afe48972160e361318d3
+      internalID: 613373797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_92
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 343
+        width: 35
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcc3cddf431087f49ab1995fe8be30bd
+      internalID: -810954146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_93
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 240
+        width: 258
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c69da653106cdad498cfe6df3aec0ccb
+      internalID: -219807309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_94
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 333
+        width: 30
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d344692f6b450644f9cdcd3e7d8aa34d
+      internalID: 1679796891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_95
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 252
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e34982360adfa14498df9072740be501
+      internalID: -1686310052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_96
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 148
+        width: 208
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81530a2d86507cf4e96b69f62503c3eb
+      internalID: 1444883812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_97
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 237
+        width: 40
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 899b7e34e7d42814396fa5a4960395e1
+      internalID: 211006736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_98
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 240
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56213d7be14cfc34d97c67c11ff61569
+      internalID: -1499700953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_99
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 222
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce46144a9e88e624dbc70f871023f5c8
+      internalID: -1472779459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_100
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 144
+        width: 118
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 922c0c1254629204ab21f961978a23e3
+      internalID: 472503387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_101
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 234
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31e3451a759f1b04eac804d2e93373de
+      internalID: -1506620632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_102
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 219
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e4d4e41655091a4bae49d132b5cc5ee
+      internalID: 591046958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_103
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 226
+        width: 26
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca56c6430e8508e4496d37adee6ac6d4
+      internalID: -1517139146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_104
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 204
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d02d60533e056da4988245c222803c5c
+      internalID: -1143407123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_105
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 162
+        width: 104
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55d486f294e082c428672d6d66963dc8
+      internalID: -2058962540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_106
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 174
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4ba82adbc5f0134cb053b3a7f42d8e6
+      internalID: -940217031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_107
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 126
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67cf804423f88184c851496332608ed7
+      internalID: 1278932147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_108
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 126
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 362b425715da4594287813817d761eaa
+      internalID: -388285573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_0: 529807355
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_1: 1160349681
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_10: 1518084453
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_100: 472503387
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_101: -1506620632
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_102: 591046958
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_103: -1517139146
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_104: -1143407123
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_105: -2058962540
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_106: -940217031
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_107: 1278932147
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_108: -388285573
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_11: -1272969614
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_12: -1331781864
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_13: -1026264782
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_14: -1266223907
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_15: -1546514680
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_16: -16241999
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_17: 1314529260
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_18: 38067000
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_19: -120022550
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_2: -439639309
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_20: 700798896
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_21: 373147492
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_22: -2002829927
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_23: 364989153
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_24: -933541300
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_25: -623528422
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_26: 1572413262
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_27: 2020969968
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_28: -105376634
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_29: -767712954
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_3: 71299412
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_30: 1542913614
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_31: 473648538
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_32: 782503297
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_33: 260034983
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_34: -1181426140
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_35: 298697140
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_36: 416203115
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_37: -2019008225
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_38: 470888560
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_39: -1137818752
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_4: -14936179
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_40: -1716223876
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_41: -1044022556
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_42: 395812078
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_43: 315398809
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_44: -1988169037
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_45: 519762276
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_46: -1179539500
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_47: -1055772760
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_48: 1629816390
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_49: 98214942
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_5: 1533953074
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_50: 1122902610
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_51: 531808272
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_52: 2107408121
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_53: 1319759635
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_54: -1398151763
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_55: -310903391
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_56: -1030493060
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_57: 327883541
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_58: -839307206
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_59: -485046765
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_6: -1455420798
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_60: -966913502
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_61: -1152832678
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_62: 1138240772
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_63: -1162334064
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_64: 1745525975
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_65: 1945553272
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_66: -16292207
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_67: 2006612365
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_68: 2097224533
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_69: -937193552
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_7: -7304941
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_70: 1286740541
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_71: 910796989
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_72: -1812729376
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_73: -1570814729
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_74: -490917250
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_75: 1212721179
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_76: 827045748
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_77: -5054
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_78: 969552737
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_79: -1868074278
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_8: -1517289232
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_80: 561135843
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_81: 993290211
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_82: -2057063820
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_83: 1896338807
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_84: -954865192
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_85: -253484182
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_86: 260380653
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_87: 606546657
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_88: -63858460
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_89: 2043309402
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_9: 1030371401
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_90: -1854226514
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_91: 613373797
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_92: -810954146
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_93: -219807309
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_94: 1679796891
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_95: -1686310052
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_96: 1444883812
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_97: 211006736
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_98: -1499700953
+      gunshot-animation-black-background-cartoon-illustration-set-orange-gun-flashes-with-fire-smoke-explosive-effect-bullet-trace-explosion-weapon-blast-burst-concept_99: -1472779459
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
